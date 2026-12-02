@@ -38,3 +38,4 @@ df = pd.DataFrame(data)
 df.to_excel('parsed_prices.xlsx', index=False)
 
 print(f"Успешно собрано товаров: {len(data)}. Файл parsed_prices.xlsx готов!")
+print('Хорошего дня')
